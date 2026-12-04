@@ -1,4 +1,7 @@
-# go
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Go: Learning Go: basics and examples." src=".github/readme/hero-light.svg">
+</picture>
 
 
 
